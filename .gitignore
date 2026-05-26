@@ -1,0 +1,12 @@
+dotnet-sdk-*/
+output/
+node_modules/
+
+# Python
+local-eeg-inference/.venv/
+**/__pycache__/
+*.pyc
+
+# .NET
+**/bin/
+**/obj/
